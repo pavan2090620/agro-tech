@@ -1,0 +1,32 @@
+body {
+font-family: Arial;
+margin: 0;
+background: #f6fff2;
+}
+header {
+background: #2d8f2d;
+padding: 20px;
+text-align: center;
+color: white;
+}
+.form-section, .advice-section {
+margin: 30px auto;
+width: 50%;
+padding: 20px;
+background: white;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+input, button {
+width: 100%;
+padding: 10px;
+margin: 10px 0;
+font-size: 16px;
+}
+button {
+background: green;
+color: white;
+border: none;
+cursor: pointer;
+}
+button:hover { background: #145214; }

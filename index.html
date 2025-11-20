@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AGROTECH</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>AGROTECH PLATFORM</h1>
+<p>Soil Advisory • Inputs Marketplace • Direct Farmer-to-Buyer</p>
+</header>
+
+
+<section class="form-section">
+<h2>Register as Farmer</h2>
+<form id="farmerForm">
+<input type="text" id="name" placeholder="Farmer Name" required>
+<input type="text" id="soil" placeholder="Soil Type" required>
+<input type="text" id="crop" placeholder="Preferred Crop" required>
+<button type="submit">Submit</button>
+</form>
+<p id="msg"></p>
+</section>
+
+
+<section class="advice-section">
+<h2>AI Crop Recommendation (Basic Demo)</h2>
+<input type="text" id="soilInput" placeholder="Enter Soil Type">
+<button onclick="getAdvice()">Get Advice</button>
+<p id="advice"></p>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
